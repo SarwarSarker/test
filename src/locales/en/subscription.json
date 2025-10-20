@@ -1,0 +1,11 @@
+{
+    "title": "Subscribe to the Service",
+    "subtitle": "Enter your number → verify PIN → access service",
+    "msisdnLabel": "Mobile number (MSISDN)",
+    "sendPin": "Send PIN",
+    "enterPin": "Enter PIN",
+    "verify": "Verify & Subscribe",
+    "success": "Subscription Active",
+    "thankYou": "Thank you. {{msisdn}} is now subscribed.",
+    "disclaimer": "You will subscribe in {{serviceName}} for {{price}} SAR {{frequency}} auto-renewed. To cancel your subscription, for {{operator}} subscribers, please send {{keyword}} to {{shortCode}} for free. To cancel from the site, please go to {{unsubscribeUrl}} and click on unsubscribe. For any inquiries please contact us on (+xxx-xxxxxxxx) or by email at {{supportEmail}}. Internet usage is deducted from your internet bundle."
+}
